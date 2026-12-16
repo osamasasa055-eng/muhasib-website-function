@@ -3,11 +3,13 @@ const FILES = {
   '': 'index.html',
   'index.html': 'index.html',
   'icon.png': 'icon.png',
+  'logo.png': 'logo.png',
   'favicon.ico': 'icon.png',
 };
 const TYPES = {
   'index.html': 'text/html; charset=utf-8',
   'icon.png': 'image/png',
+  'logo.png': 'image/png',
 };
 
 export default async ({ req, res, error }) => {
@@ -27,7 +29,7 @@ export default async ({ req, res, error }) => {
       status: 200,
       headers: {
         'Content-Type': TYPES[file],
-        'Cache-Control': 'public, max-age=300',
+        'Cache-Control': 'public, max-age=60',
       },
     });
   } catch (e) {
