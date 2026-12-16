@@ -1,0 +1,8 @@
+{
+  "name": "muhasib-website-function",
+  "version": "1.0.0",
+  "description": "Appwrite Function serving the Muhasib website",
+  "type": "module",
+  "main": "src/main.js",
+  "dependencies": {}
+}
