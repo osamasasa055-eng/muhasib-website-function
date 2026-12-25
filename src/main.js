@@ -25,6 +25,10 @@ const DOWNLOADS = {
     asset: 'Muhasib-support.apk',
     type: 'application/vnd.android.package-archive',
   },
+  'download/admin.apk': {
+    asset: 'Muhasib-admin.apk',
+    type: 'application/vnd.android.package-archive',
+  },
   'download/windows.exe': {
     asset: 'Muhasib-Setup.exe',
     type: 'application/vnd.microsoft.portable-executable',
